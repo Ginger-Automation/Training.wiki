@@ -1,4 +1,4 @@
-Welcome to the Training wiki!
+***Welcome to the Training wiki!***
 
 # This is the first point.
 
